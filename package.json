@@ -1,0 +1,10 @@
+{
+  "name": "clinidialogue",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check cases-data.js && node --check conversation.js && node --check complete.js && node --check review.js && node --check feedback.js && node --check feedback-playback.js && node --check video-transcript.js && node --check transcript-data.js && node --check login.js && node --check transcription.js && node --check server.mjs"
+  }
+}
