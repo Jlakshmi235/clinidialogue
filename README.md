@@ -28,8 +28,6 @@ Open http://localhost:5187. No npm dependencies are required.
 
 This is a frontend demonstration, not a clinical assessment tool. Patient replies are scripted, the microphone is a visual toggle, login and email sending are simulated, and dashboard metrics include sample data. The recorded conversation and its annotations concern Robert Wilson's chest-pain case. Feedback combines keyword checks with curated observations. Notes and sessions are stored on the current device only.
 
-The repository uses Git LFS for `demo.mov`.
-
 ## Validation
 
 ```bash
