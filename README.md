@@ -4,11 +4,9 @@ A frontend prototype for medical students to practice clinical history taking.
 
 ## Run locally
 
-Requires Node.js and Git LFS for the demo video.
+Requires Node.js. The demo video is local-only and is not included in this repository.
 
 ```bash
-git lfs install
-git lfs pull
 npm run dev
 ```
 
@@ -27,6 +25,8 @@ Open http://localhost:5187. No npm dependencies are required.
 ## Demo limitations
 
 This is a frontend demonstration, not a clinical assessment tool. Patient replies are scripted, the microphone is a visual toggle, login and email sending are simulated, and dashboard metrics include sample data. The recorded conversation and its annotations concern Robert Wilson's chest-pain case. Feedback combines keyword checks with curated observations. Notes and sessions are stored on the current device only.
+
+To enable recorded playback, place your local `demo.mov` in the project root. This file is ignored by Git.
 
 ## Validation
 
